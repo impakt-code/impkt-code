@@ -14,7 +14,7 @@ Code appears here when its episode is released.
 
 ```bash
 cd inside-the-model/season-1
-node ep01.mjs
+node part01.mjs
 ```
 
 To run every file and check none of them fail:
