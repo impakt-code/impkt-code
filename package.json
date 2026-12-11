@@ -1,0 +1,10 @@
+{
+  "name": "impkt-code",
+  "private": true,
+  "type": "module",
+  "description": "Code from the Impakt Code YouTube series.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": { "node": ">=22" }
+}
