@@ -1,14 +1,17 @@
 # Inside the Model, season 1
 
-The code from each episode. You need Node 22 or later, and nothing to install.
+The code from each episode, part by part. Each part builds on the one before, so it reads like a short course.
+You need Node 22 or later, and nothing to install.
 
-Run any file from this folder, for example `node ep01.mjs`. Each episode has two files:
+Run any file from this folder, for example `node part01.mjs`. Each part has two files:
 
-- `epNN.mjs` is the puzzle from the start of the episode.
-- `epNN-build.mjs` is the code built during the episode, and the challenge at the end.
+- `partNN.mjs` is the puzzle the part opens with.
+- `partNN-build.mjs` is the code built in the part, and the challenge.
 
-`toy.mjs` is the small model the season builds. Each episode adds a section to it.
+`toy.mjs` is the small model the season builds. Each part adds a section to it.
 
-## Episodes
+## Build a language model
 
-- `ep01.mjs` and `ep01-build.mjs`: Tokens, not letters
+- Part 1: Tokens, not letters. `part01.mjs` and `part01-build.mjs`
+- Part 2: The next token. `part02.mjs` and `part02-build.mjs`
+- Part 3: Temperature. `part03.mjs` and `part03-build.mjs`

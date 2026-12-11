@@ -1,4 +1,4 @@
-// Episode 1, build and real code: a tiny tokenizer, counting what people see, and a truncation bug.
+// Part 1, build and real code: a tiny tokenizer, counting what people see, and a truncation bug.
 import { tokenize, detokenize } from "./toy.mjs";
 console.log(JSON.stringify(tokenize("unbelievable")));
 console.log(JSON.stringify(tokenize("strawberry")));
