@@ -5,7 +5,7 @@ import { readdirSync } from "node:fs";
 import { join } from "node:path";
 
 const files = readdirSync(".", { recursive: true })
-  .filter((f) => /(^|\/)part\d\d(-build)?\.mjs$/.test(f))
+  .filter((f) => /(^|\/)part\d\d(-start|-build)?\.mjs$/.test(f))
   .sort();
 
 for (const file of files) {
