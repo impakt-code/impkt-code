@@ -15,4 +15,4 @@ Run any file from this folder, for example `node part01.mjs`. Each part has thre
 
 - Part 1: Tokens, not letters. `part01.mjs` and `part01-build.mjs`
 - Part 2: The next token. `part02.mjs` and `part02-build.mjs`
-- Part 3: Temperature. `part03.mjs` and `part03-build.mjs`
+- Part 3: Temperature, ending with the whole model writing its own sentences. `part03.mjs` and `part03-build.mjs`

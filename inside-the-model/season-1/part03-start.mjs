@@ -1,6 +1,6 @@
 // Part 3: the sampler. Start here, and fill in the functions as you watch.
 // Run it with: node part03-start.mjs
-import { seeded } from "./toy.mjs";
+import { seeded, train, nextOdds } from "./toy.mjs";
 
 // Takes a list of scores, and gives back odds that add up to 1.
 function softmax(scores, temperature = 1) {
@@ -40,6 +40,24 @@ for (const t of [0.5, 1, 2]) {
 }
 
 console.log(JSON.stringify(topP(softmax([2, 1, 0]), 0.9))); // should be [0.731,0.269,0]
+
+// Put it together. This is generate from Part 2, with one change: Sampler picks each word, not the favourite.
+// `train` and `nextOdds` are ready-made, in toy.mjs, the same as the ones you built in Part 2.
+function generate(weights, start, length, temperature, random) {
+  const words = start.split(" ");
+  while (words.length < length) {
+    const odds = nextOdds(weights, words.at(-1));
+    const next = Object.keys(odds);
+    if (next.length === 0) break;
+    // 1. Turn the odds back into scores: Object.values(odds).map(Math.log)
+    // 2. Push the word Sampler picks: next[sample(softmax(scores, temperature), random)]
+    words.push(next[0]);
+  }
+  return words.join(" ");
+}
+const weights = train(["the cat sat on the mat", "the dog sat on the cat", "the cat saw the dog"]);
+for (const dice of [7, 8, 2]) console.log(generate(weights, "the", 6, 1, seeded(dice)));
+// should be: the cat sat on the mat / the cat saw the dog sat / the dog sat on the dog
 
 // Your challenge: three equal scores. What are the odds at each temperature?
 // console.log(softmax([5, 5, 5], 0.1), softmax([5, 5, 5], 10));
