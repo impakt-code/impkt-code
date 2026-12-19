@@ -14,3 +14,4 @@ Or paste it into your browser’s console.
 | Episode | Title | Programs |
 | --- | --- | --- |
 | 1 | [Read first, run second](ep01-read-first-run-second/) | `main.js`, `teaser.js` |
+| 2 | [Where names live](ep02-where-names-live/) | `withVar.js`, `withLet.js`, `teaser.js` |
