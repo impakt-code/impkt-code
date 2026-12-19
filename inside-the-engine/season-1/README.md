@@ -15,3 +15,4 @@ Or paste it into your browser’s console.
 | --- | --- | --- |
 | 1 | [Read first, run second](ep01-read-first-run-second/) | `main.js`, `teaser.js` |
 | 2 | [Where names live](ep02-where-names-live/) | `withVar.js`, `withLet.js`, `teaser.js` |
+| 3 | [Ask upstairs](ep03-ask-upstairs/) | `shadow.js`, `chain.js`, `teaser.js` |
