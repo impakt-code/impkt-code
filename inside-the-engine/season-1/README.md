@@ -17,3 +17,4 @@ Or paste it into your browser’s console.
 | 2 | [Where names live](ep02-where-names-live/) | `withVar.js`, `withLet.js`, `teaser.js` |
 | 3 | [Ask upstairs](ep03-ask-upstairs/) | `shadow.js`, `chain.js`, `teaser.js` |
 | 4 | [Ready or locked](ep04-ready-or-locked/) | `stored.js`, `declared.js`, `teaser.js` |
+| 5 | [The list that stays open](ep05-the-list-that-stays-open/) | `once.js`, `twice.js`, `teaser.js` |
